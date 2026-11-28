@@ -5,7 +5,8 @@ private enum PuriStyle: String, CaseIterable, Identifiable {
     case milkWhite = "MilkWhite"
     case sodaBlue = "SodaBlue"
 
-    var id: Self { self }
+    var id: Self { self
+    }
 
     var title: String {
         switch self {
